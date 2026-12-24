@@ -1,5 +1,5 @@
 // Network first, cache as fallback, so a new build is never hidden by an old one.
-const C = 'meter-madness-6';
+const C = 'meter-madness-7';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {
